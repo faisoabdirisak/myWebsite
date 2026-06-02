@@ -1,0 +1,124 @@
+{
+  "projects": [
+    {
+      "id": "1",
+      "title": "Colossus Reservation System (CRS)",
+      "description": "An airline seat reservation system for a 24-seat plane with two daily flights (outbound & inbound). Users can view, assign, and delete seat assignments, with alphabetical listing of passengers.",
+      "technologies": ["C", "Structs", "Arrays"],
+      "category": "systems",
+      "image": "/assets/project1.jpg",
+      "githubUrl": "https://github.com/faisoabdirisak/CRS",
+      "liveUrl": "#"
+    },
+    {
+      "id": "2",
+      "title": "DevHub",
+      "description": "A developer portfolio platform where developers can create profiles, showcase projects, and get discovered. Includes search, pagination, and a REST API.",
+      "technologies": ["Python", "Django", "Django REST Framework", "SQLite", "HTML/CSS"],
+      "category": "web-apps",
+      "image": "/assets/project2.jpg",
+      "githubUrl": "https://github.com/faisoabdirisak/devhub",
+      "liveUrl": "#"
+    },
+    {
+      "id": "3",
+      "title": "Elewa",
+      "description": "An open-source chatbot platform for delivering courses over WhatsApp, Telegram, and Messenger. Includes a drag-and-drop conversation builder, channel management, and live chat takeover.",
+      "technologies": ["Angular 15", "Angular Material", "Firebase", "Firestore", "Firebase Cloud Functions", "NX Monorepo", "TypeScript", "jsPlumb"],
+      "category": "full-stack",
+      "image": "/assets/project3.jpg",
+      "githubUrl": "https://github.com/faisoabdirisak/elewa",
+      "liveUrl": "#"
+    },
+    {
+      "id": "4",
+      "title": "Yolo",
+      "description": "An e-commerce web app for listing and selling products, and a DevOps showcase with full containerization and Kubernetes deployment on GCP.",
+      "technologies": ["React", "Node.js", "Express", "MongoDB", "Docker", "Docker Compose", "Ansible", "Vagrant", "Kubernetes", "GCP"],
+      "category": "devops",
+      "image": "/assets/project4.jpg",
+      "githubUrl": "https://github.com/faisoabdirisak/yolo",
+      "liveUrl": "#"
+    },
+    {
+      "id": "5",
+      "title": "ecom-react-django",
+      "description": "A full-stack e-commerce app with a React frontend and Django backend, featuring product listings, shopping cart, and Redux state management.",
+      "technologies": ["React", "Redux", "Redux Thunk", "React Bootstrap", "Axios", "Django", "Python", "SQLite"],
+      "category": "full-stack",
+      "image": "/assets/project5.jpg",
+      "githubUrl": "https://github.com/faisoabdirisak/ecom-react-django",
+      "liveUrl": "#"
+    },
+    {
+      "id": "6",
+      "title": "Google Book Finder",
+      "description": "A simple app that lets users search for books using the Google Books API and displays results with cover images and details.",
+      "technologies": ["React", "Axios", "Google Books API"],
+      "category": "web-apps",
+      "image": "/assets/project6.jpg",
+      "githubUrl": "https://github.com/faisoabdirisak/GoogleBookFinder",
+      "liveUrl": "#"
+    },
+    {
+      "id": "7",
+      "title": "React GitHub Search",
+      "description": "A GitHub user search app that fetches and displays GitHub profiles and their repositories using the GitHub REST API.",
+      "technologies": ["React", "GitHub REST API"],
+      "category": "web-apps",
+      "image": "/assets/project7.jpg",
+      "githubUrl": "https://github.com/faisoabdirisak/reactGithubSearch",
+      "liveUrl": "#"
+    },
+    {
+      "id": "8",
+      "title": "real-state",
+      "description": "A real estate listing app where users can browse properties, view them on an interactive map, and see listing details with image sliders.",
+      "technologies": ["React", "Firebase", "Firestore", "Tailwind CSS", "React Leaflet", "Swiper", "React Router"],
+      "category": "full-stack",
+      "image": "/assets/project8.jpg",
+      "githubUrl": "https://github.com/faisoabdirisak/real-state",
+      "liveUrl": "#"
+    },
+    {
+      "id": "9",
+      "title": "NextDoor",
+      "description": "A neighborhood community app where users can set up profiles, find neighbors, discover local businesses, and post updates visible to their neighborhood.",
+      "technologies": ["Python", "Django", "PostgreSQL", "Bootstrap", "HTML/CSS"],
+      "category": "web-apps",
+      "image": "/assets/project9.jpg",
+      "githubUrl": "https://github.com/faisoabdirisak/NextDoor",
+      "liveUrl": "#"
+    },
+    {
+      "id": "10",
+      "title": "Linux Adduser Script",
+      "description": "A Python automation script that bulk-creates Linux user accounts from an input file, replacing manual adduser, passwd, and usermod commands. Includes a dry-run mode.",
+      "technologies": ["Python", "subprocess", "Ubuntu", "Linux"],
+      "category": "devops",
+      "image": "/assets/project10.jpg",
+      "githubUrl": "https://github.com/faisoabdirisak/inet_4031_adduser_script",
+      "liveUrl": "#"
+    },
+    {
+      "id": "11",
+      "title": "Highly Available AWS Website",
+      "description": "Designed and deployed a highly available AWS-hosted website using EC2, S3, Load Balancer, and Route 53. Implemented redundancy testing and managed updates via AWS CLI and CloudShell with documented fault-tolerant architecture.",
+      "technologies": ["AWS EC2", "S3", "Load Balancer", "Route 53", "AWS CLI", "CloudShell"],
+      "category": "cloud",
+      "image": "/assets/project11.jpg",
+      "githubUrl": "https://github.com/faisoabdirisak",
+      "liveUrl": "#"
+    },
+    {
+      "id": "12",
+      "title": "AWS Cloud Architecture Labs",
+      "description": "Designed and deployed AWS cloud architectures covering EC2, S3, VPC, Route 53, CloudFront, Load Balancers, Auto Scaling Groups, NAT Gateways, and public/private subnets. Built serverless workflows with Lambda, SNS, SQS, and DynamoDB. Integrated Cognito for authentication and RBAC, deployed decoupled cloud applications, and applied Well-Architected Framework principles for reliability, security, performance, and operational excellence.",
+      "technologies": ["AWS EC2", "VPC", "CloudFront", "Lambda", "SNS", "SQS", "DynamoDB", "Cognito", "Auto Scaling", "Route 53", "NAT Gateway"],
+      "category": "cloud",
+      "image": "/assets/project12.jpg",
+      "githubUrl": "https://github.com/faisoabdirisak",
+      "liveUrl": "#"
+    }
+  ]
+}

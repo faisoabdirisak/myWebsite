@@ -1,0 +1,28 @@
+{
+  "certifications": [
+    {
+      "id": "1",
+      "name": "DevOps Engineering Course",
+      "institution": "Moringa School",
+      "location": "Nairobi, Kenya",
+      "date": "11/2024 – 02/2025",
+      "topics": ["Containerization: Docker, Kubernetes", "CI/CD: Jenkins, GitHub Actions", "Cloud: AWS, Azure, Google Cloud Platform", "Infrastructure as Code: Terraform, Ansible"]
+    },
+    {
+      "id": "2",
+      "name": "Software Development Course",
+      "institution": "iTalanta Academy",
+      "location": "Nairobi, Kenya",
+      "date": "08/2021 – 07/2022",
+      "topics": ["Web development: HTML, CSS, JavaScript, jQuery", "Front-end: React.js", "Backend: Firebase Cloud"]
+    },
+    {
+      "id": "3",
+      "name": "Full-Stack Development Course",
+      "institution": "Moringa School",
+      "location": "Nairobi, Kenya",
+      "date": "09/2021 – 05/2022",
+      "topics": ["Web development: HTML, CSS, JavaScript, jQuery", "Front-end: AngularJS", "Backend: Python, Flask, Django, PostgreSQL"]
+    }
+  ]
+}

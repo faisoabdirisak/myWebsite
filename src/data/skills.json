@@ -1,0 +1,49 @@
+{
+  "categories": [
+    {
+      "name": "Programming Languages",
+      "icon": "code",
+      "skills": ["Python", "JavaScript", "TypeScript", "C", "C++", "C#", "Java", "HTML/CSS", "SQL", "Deluge Script"]
+    },
+    {
+      "name": "Frontend Development",
+      "icon": "monitor",
+      "skills": ["React.js", "Angular", "Next.js", "jQuery", "Tailwind CSS", "Bootstrap"]
+    },
+    {
+      "name": "Backend & APIs",
+      "icon": "server",
+      "skills": ["Django", "Flask", "Node.js", "Firebase Cloud Functions", "REST APIs"]
+    },
+    {
+      "name": "Databases",
+      "icon": "database",
+      "skills": ["PostgreSQL", "MySQL", "MongoDB", "Firebase Firestore", "DynamoDB", "JSON", "Relational Database Design"]
+    },
+    {
+      "name": "Cloud & Infrastructure",
+      "icon": "cloud",
+      "skills": ["AWS (EC2, S3, VPC, Route 53, CloudFront, Lambda, DynamoDB, SNS, SQS, Cognito, Auto Scaling, Load Balancing)", "Microsoft Azure", "Google Cloud Platform"]
+    },
+    {
+      "name": "DevOps & Automation",
+      "icon": "settings",
+      "skills": ["Docker", "Kubernetes", "Terraform", "Ansible", "Jenkins", "GitHub Actions", "CI/CD Pipelines", "Infrastructure as Code (IaC)", "Linux Fundamentals"]
+    },
+    {
+      "name": "Networking & Systems",
+      "icon": "network",
+      "skills": ["TCP/IP Concepts", "Cloud Networking", "Public/Private Subnets", "NAT Gateways", "High Availability Architecture", "System Integration", "Network Programming Foundations"]
+    },
+    {
+      "name": "Software Engineering",
+      "icon": "layers",
+      "skills": ["Full-Stack Development", "Agile Development", "Debugging", "Version Control", "SDLC", "System Design", "Testing & Documentation"]
+    },
+    {
+      "name": "Tools & Platforms",
+      "icon": "tool",
+      "skills": ["Git", "GitHub", "VS Code", "Postman", "Jupyter Notebook", "PyCharm", "IntelliJ", "AWS CLI", "CloudShell", "Kiro"]
+    }
+  ]
+}

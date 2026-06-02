@@ -1,0 +1,17 @@
+{
+  "name": "Faiso A. Hussein",
+  "title": "Software Engineer | Aspiring DevOps/Cloud Engineer",
+  "location": "Shakopee, MN, USA",
+  "email": "faisoabdirisak@gmail.com",
+  "phone": "(612) 283-8374",
+  "heroIntro": "I build things for the web — from clean user interfaces to scalable backend systems and cloud-ready infrastructure. Whether it's a full-stack app or a DevOps pipeline, I'm driven by the craft of solving real problems with code.",
+  "aboutBio": "I'm Faiso A. Hussein, a Software Engineer based in Shakopee, MN with 1+ years of hands-on experience building full-stack web applications and exploring the DevOps and cloud space. My background spans Python, Django, React, and Node.js on the application side, and Docker, Kubernetes, Ansible, and AWS on the infrastructure side. I'm passionate about writing clean, maintainable code and automating the parts that shouldn't need human attention. I thrive in environments where I can wear multiple hats — shipping features, optimizing deployments, and contributing to team growth. I'm currently open to new opportunities and relocation.",
+  "summary": "Software Engineer with 1+ years of experience in full-stack development and web application development. Educational experience in cloud computing (AWS and Azure), DevOps, developing Web based applications, iterative development, and contributing to internally used software across various functions.",
+  "openToRelocation": true,
+  "foot": "Software Engineer specializing in full-stack development, cloud computing, and DevOps.",
+  "social": {
+    "linkedin": "https://www.linkedin.com/in/faiso-hussein",
+    "github": "https://github.com/faisoabdirisak",
+    "portfolio": "https://my-portfolio-eight-sigma-93.vercel.app/"
+  }
+}

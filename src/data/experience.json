@@ -1,0 +1,68 @@
+{
+  "experiences": [
+    {
+      "id": "1",
+      "company": "Redian Software Global",
+      "location": "Nairobi, Kenya",
+      "period": "05/2023 - 02/2025",
+      "roles": [
+        {
+          "title": "Software Engineer",
+          "period": "05/2024 - 02/2025",
+          "responsibilities": [
+            "Contributed to payroll system for mid-size client with sites in Uganda, Tanzania, and Kenya, primarily contributing back-end JavaScript code to integrate functionality from Zoho products.",
+            "Contributed to customer management and social media marketing management software for insurance company, with functionality to seamlessly add social media contacts and commenters to sales funnel.",
+            "Designed and built CRM portals with interactive dashboards, increasing client engagement and visibility into key metrics.",
+            "Migrated data across multiple systems with zero data loss, ensuring smooth transitions and system continuity.",
+            "Implemented version control and documentation standards, improving team collaboration and project maintainability."
+          ]
+        },
+        {
+          "title": "Software Engineering Intern",
+          "period": "05/2023 - 05/2024",
+          "responsibilities": [
+            "Contributed to payroll system integrations using JavaScript and Zoho products.",
+            "Assisted in developing customer management solutions for various clients.",
+            "Supported data migration projects ensuring data integrity.",
+            "Participated in code reviews and documentation processes."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "company": "Elewa",
+      "location": "Nairobi, Kenya",
+      "period": "10/2022 - 04/2023",
+      "roles": [
+        {
+          "title": "Full-Stack Developer Intern",
+          "period": "10/2022 - 04/2023",
+          "responsibilities": [
+            "Contributed to internal project to develop open-source chatbot editor, including developing and maintaining full-stack features using Angular for frontend and Firebase for backend services including Firestore and Firebase Authentication.",
+            "Utilized Monorepos with NX to enable scalable, modular development across teams.",
+            "Built reusable components and integrated Firebase cloud functions to support real-time updates and backend logic."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "company": "Moyale Institute",
+      "location": "Nairobi, Kenya",
+      "period": "01/2022 - 08/2022",
+      "roles": [
+        {
+          "title": "Frontend Developer",
+          "period": "01/2022 - 08/2022",
+          "responsibilities": [
+            "Contributed to team of developers building responsive institutional website using HTML5, CSS3, JavaScript, and jQuery.",
+            "Worked closely with stakeholders, including school leadership, to gather requirements and implement user-centric web designs.",
+            "Ensured the site was mobile-friendly and cross-browser compatible to maximize accessibility.",
+            "Contributed to integrating interactive features and visual elements aligned with the institute's brand identity and goals."
+          ]
+        }
+      ]
+    }
+  ]
+}
