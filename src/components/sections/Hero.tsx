@@ -2,6 +2,7 @@ import { motion } from 'framer-motion';
 import { FaGithub, FaLinkedin, FaEnvelope, FaDownload } from 'react-icons/fa';
 import { Button } from '@/components/ui/button';
 import personalData from '@/data/personal.json';
+import logo from '@/assets/logo.png';
 
 
 export default function Hero() {
@@ -111,8 +112,8 @@ export default function Hero() {
           >
             <div className="w-full h-96 bg-gradient-to-br from-primary-200 to-primary-400 dark:from-primary-800 dark:to-primary-600 rounded-full blur-3xl opacity-30 absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2"></div>
             <div className="relative z-10 flex items-center justify-center">
-              <div className="w-80 h-80 bg-gradient-to-br from-primary-500 to-primary-700 rounded-full flex items-center justify-center text-white text-8xl font-bold shadow-2xl">
-                F.A.H
+              <div className="w-80 h-80 rounded-full overflow-hidden shadow-2xl border-4 border-primary-200 dark:border-primary-700">
+                <img src={logo} alt="Faiso A. Hussein logo" className="w-full h-full object-cover" />
               </div>
             </div>
           </motion.div>
