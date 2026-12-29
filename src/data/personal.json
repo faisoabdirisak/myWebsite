@@ -1,16 +1,15 @@
 {
-  "name": "Faiso A. Hussein",
-  "title": "Software Engineer | Aspiring DevOps/Cloud Engineer",
+  "name": "Faiso Hussein",
+  "title": "Software Engineer | DevSecOps & Cloud Infrastructure",
   "location": "Shakopee, MN, USA",
   "email": "faisoabdirisak@gmail.com",
-  "phone": "(612) 283-8374",
-  "heroIntro": "I build things for the web — from clean user interfaces to scalable backend systems and cloud-ready infrastructure. Whether it's a full-stack app or a DevOps pipeline, I'm driven by the craft of solving real problems with code.",
-  "aboutBio": "I'm Faiso A. Hussein, a Software Engineer based in Shakopee, MN with 1+ years of hands-on experience building full-stack web applications and exploring the DevOps and cloud space. My background spans Python, Django, React, and Node.js on the application side, and Docker, Kubernetes, Ansible, and AWS on the infrastructure side. I'm passionate about writing clean, maintainable code and automating the parts that shouldn't need human attention. I thrive in environments where I can wear multiple hats — shipping features, optimizing deployments, and contributing to team growth. I'm currently open to new opportunities and relocation.",
-  "summary": "Software Engineer with 1+ years of experience in full-stack development and web application development. Educational experience in cloud computing (AWS and Azure), DevOps, developing Web based applications, iterative development, and contributing to internally used software across various functions.",
+  "heroIntro": "I build full-stack applications and automate their deployment. As an AWS Certified Cloud Practitioner, I work with cloud infrastructure, container security, and CI/CD pipelines.",
+  "aboutBio": "At Link Clicks, I assessed how a marketing platform protects accounts and customer data. At Redian, I worked on payroll and CRM systems across three countries. Those experiences shaped my interest in securing the path from code to production. I study DevSecOps and project management at the University of Minnesota Twin Cities.",
+  "summary": "AWS Certified Cloud Practitioner and software engineer with experience in SaaS security assessments, containerized deployments, and full-stack development.",
   "openToRelocation": true,
-  "foot": "Software Engineer specializing in full-stack development, cloud computing, and DevOps.",
+  "foot": "Software Engineer | DevSecOps & Cloud Infrastructure",
   "social": {
-    "linkedin": "https://www.linkedin.com/in/faiso-hussein",
+    "linkedin": "https://www.linkedin.com/in/faiso-abdirisak/",
     "github": "https://github.com/faisoabdirisak",
     "portfolio": "https://my-portfolio-eight-sigma-93.vercel.app/"
   }

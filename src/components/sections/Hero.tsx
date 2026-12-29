@@ -1,123 +1,59 @@
-import { motion } from 'framer-motion';
 import { FaGithub, FaLinkedin, FaEnvelope, FaDownload } from 'react-icons/fa';
+import { ArrowRight } from 'lucide-react';
 import { Button } from '@/components/ui/button';
-import personalData from '@/data/personal.json';
-import logo from '@/assets/logo.png';
+import personal from '@/data/personal.json';
+import { projects } from '@/data/projects.json';
+import { experiences } from '@/data/experience.json';
+import { education } from '@/data/education.json';
 
+const highlights = [
+  ['AWS Certified', 'Cloud Practitioner'],
+  [projects.length + ' projects', 'Technical portfolio'],
+  [experiences.length + ' companies', 'Work experience'],
+  [education[0].expectedGraduation, 'Expected graduation'],
+];
 
 export default function Hero() {
-  const handleScroll = (id: string) => {
-    const element = document.querySelector(id);
-    if (element) {
-      element.scrollIntoView({ behavior: 'smooth' });
-    }
-  };
-
   return (
-    <section
-      id="home"
-      className="min-h-screen flex items-center justify-center bg-gradient-to-br from-primary-50 to-white dark:from-gray-900 dark:to-gray-800 px-6"
-    >
-      <div className="max-w-7xl mx-auto w-full py-20">
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
-          <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.6 }}
-            className="space-y-6"
-          >
-            <motion.div
-              initial={{ opacity: 0 }}
-              animate={{ opacity: 1 }}
-              transition={{ delay: 0.2 }}
-            >
-              <p className="text-primary-600 dark:text-primary-400 font-semibold text-lg">
-                Hi, I'm
+    <section id="home" className="relative isolate overflow-hidden bg-gradient-to-br from-sky-950 via-slate-900 to-slate-950 text-white">
+      <svg aria-hidden="true" className="absolute right-0 bottom-0 w-full lg:w-3/4 -z-10 stroke-sky-400/15" viewBox="0 0 960 460" fill="none">
+        {Array.from({ length: 24 }, (_, i) => (
+          <path key={i} d="M-30 480 C240 480 210 190 535 255 S825 130 1010 65" transform={'translate(0 ' + i * 8 + ')'} />
+        ))}
+      </svg>
+      <div className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12 py-12 lg:pt-20">
+        <div className="grid lg:grid-cols-[1.65fr_1fr] items-center gap-10">
+          <div className="animate-fade-in">
+            <div className="flex items-center gap-3 mb-5">
+              <img className="lg:hidden w-16 h-16 object-cover rounded-full" src="/portrait.webp" alt="" />
+              <p className="text-sm font-medium flex items-center gap-2">
+                <span className="w-2 h-2 bg-emerald-500 rounded-full shrink-0" />
+                Shakopee, MN · Open to relocation
               </p>
-              <h1 className="text-5xl md:text-6xl font-bold mt-2 bg-gradient-to-r from-primary-600 to-primary-800 dark:from-primary-400 dark:to-primary-600 bg-clip-text text-transparent">
-                {personalData.name}
-              </h1>
-              <p className="text-2xl md:text-3xl font-semibold text-gray-700 dark:text-gray-300 mt-2">
-                {personalData.title}
-              </p>
-            </motion.div>
-
-            <motion.p
-              initial={{ opacity: 0 }}
-              animate={{ opacity: 1 }}
-              transition={{ delay: 0.4 }}
-              className="text-lg text-gray-600 dark:text-gray-400 max-w-2xl"
-            >
-              {personalData.heroIntro}
-            </motion.p>
-
-            <motion.div
-              initial={{ opacity: 0 }}
-              animate={{ opacity: 1 }}
-              transition={{ delay: 0.6 }}
-              className="flex flex-wrap gap-4"
-            >
-              <Button
-                size="lg"
-                onClick={() => handleScroll('#contact')}
-                className="gap-2"
-              >
-                <FaEnvelope />
-                Get In Touch
-              </Button>
-              <a href="/Faiso_Hussein_Resume.pdf" download>
-                <Button size="lg" variant="outline" className="gap-2">
-                  <FaDownload />
-                  Download Resume
-                </Button>
-              </a>
-            </motion.div>
-
-            <motion.div
-              initial={{ opacity: 0 }}
-              animate={{ opacity: 1 }}
-              transition={{ delay: 0.8 }}
-              className="flex gap-4"
-            >
-              <a
-                href={personalData.social.github}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="text-3xl text-gray-600 dark:text-gray-400 hover:text-primary-600 dark:hover:text-primary-400 transition-all hover:scale-110"
-              >
-                <FaGithub />
-              </a>
-              <a
-                href={personalData.social.linkedin}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="text-3xl text-gray-600 dark:text-gray-400 hover:text-primary-600 dark:hover:text-primary-400 transition-all hover:scale-110"
-              >
-                <FaLinkedin />
-              </a>
-              <a
-                href={`mailto:${personalData.email}`}
-                className="text-3xl text-gray-600 dark:text-gray-400 hover:text-primary-600 dark:hover:text-primary-400 transition-all hover:scale-110"
-              >
-                <FaEnvelope />
-              </a>
-            </motion.div>
-          </motion.div>
-
-          <motion.div
-            initial={{ opacity: 0, scale: 0.8 }}
-            animate={{ opacity: 1, scale: 1 }}
-            transition={{ duration: 0.6, delay: 0.3 }}
-            className="relative hidden lg:flex items-center justify-center"
-          >
-            <div className="w-full h-96 bg-gradient-to-br from-primary-200 to-primary-400 dark:from-primary-800 dark:to-primary-600 rounded-full blur-3xl opacity-30 absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2"></div>
-            <div className="relative z-10 flex items-center justify-center">
-              <div className="w-80 h-80 rounded-full overflow-hidden shadow-2xl border-4 border-primary-200 dark:border-primary-700">
-                <img src={logo} alt="Faiso A. Hussein logo" className="w-full h-full object-cover" />
-              </div>
             </div>
-          </motion.div>
+            <h1 className="text-[2.6rem] sm:text-7xl font-bold tracking-tight">{personal.name}</h1>
+            <p className="text-xl sm:text-2xl font-semibold text-sky-300 mt-4">{personal.title}</p>
+            <p className="mt-5 text-lg leading-8 text-slate-200 max-w-2xl">{personal.heroIntro}</p>
+            <p className="text-sm mt-4 text-slate-300">{education[0].institution} · {education[0].expectedGraduation}</p>
+            <div className="flex flex-wrap items-center gap-3 mt-7">
+              <Button asChild className="bg-sky-300 hover:bg-sky-200 dark:bg-sky-300 dark:hover:bg-sky-200 text-slate-950 rounded-lg"><a href="#portfolio" className="gap-2">View Projects <ArrowRight size={16} /></a></Button>
+              <Button asChild variant="outline" className="rounded-lg border-white/40 hover:bg-white/10"><a href="/Faiso_Hussein_Resume.pdf" download className="gap-2"><FaDownload /> Download Résumé</a></Button>
+              <Button asChild variant="ghost" className="hover:bg-white/10"><a href="#contact">Contact Me</a></Button>
+            </div>
+            <div className="flex gap-5 mt-5 text-sm font-medium text-sky-200">
+              <a className="flex items-center gap-2 hover:underline" href={personal.social.github}><FaGithub />GitHub</a>
+              <a className="flex items-center gap-2 hover:underline" href={personal.social.linkedin}><FaLinkedin />LinkedIn</a>
+              <a className="flex items-center gap-2 hover:underline" href={'mailto:' + personal.email}><FaEnvelope />Email</a>
+            </div>
+          </div>
+          <img src="/portrait.webp" alt={personal.name} className="hidden lg:block w-full max-w-sm justify-self-end aspect-[4/5] object-cover rounded-3xl shadow-2xl ring-1 ring-white/25" />
         </div>
+        <dl className="mt-12 border-t border-white/20 pt-7 grid grid-cols-2 md:grid-cols-4 gap-5">
+          {highlights.map(([value, label]) => <div key={label} className="flex flex-col-reverse">
+            <dt className="text-sm text-slate-300">{label}</dt>
+            <dd className="text-xl md:text-2xl font-semibold tracking-tight">{value}</dd>
+          </div>)}
+        </dl>
       </div>
     </section>
   );

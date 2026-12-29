@@ -1,73 +1,37 @@
-import { motion } from 'framer-motion';
-import { useInView } from 'react-intersection-observer';
-import { Card, CardContent } from '@/components/ui/card';
-import certificationsData from '@/data/certifications.json';
-import { FaCertificate, FaMapMarkerAlt, FaCalendar } from 'react-icons/fa';
+import { ArrowUpRight, Award, BookOpen, BadgeCheck } from 'lucide-react';
+import { certifications } from '@/data/certifications.json';
 
 export default function Certifications() {
-  const [ref, inView] = useInView({
-    triggerOnce: true,
-    threshold: 0.1,
-  });
-
   return (
-    <section id="certifications" className="py-20 px-6 bg-white dark:bg-gray-900">
-      <div className="max-w-7xl mx-auto">
-        <motion.div
-          ref={ref}
-          initial={{ opacity: 0, y: 20 }}
-          animate={inView ? { opacity: 1, y: 0 } : {}}
-          transition={{ duration: 0.6 }}
-        >
-          <h2 className="text-4xl font-bold text-center mb-4">Certifications & Courses</h2>
-          <div className="w-20 h-1 bg-primary-600 mx-auto mb-12"></div>
-
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-            {certificationsData.certifications.map((cert, index) => (
-              <motion.div
-                key={cert.id}
-                initial={{ opacity: 0, y: 20 }}
-                animate={inView ? { opacity: 1, y: 0 } : {}}
-                transition={{ duration: 0.6, delay: index * 0.1 }}
-              >
-                <Card className="h-full hover:shadow-xl transition-shadow">
-                  <CardContent className="p-6">
-                    <FaCertificate className="text-4xl text-primary-600 dark:text-primary-400 mb-4" />
-                    <h3 className="text-xl font-bold text-primary-600 dark:text-primary-400 mb-2">
-                      {cert.name}
-                    </h3>
-                    <p className="font-semibold text-gray-700 dark:text-gray-300 mb-2">
-                      {cert.institution}
-                    </p>
-                    <div className="text-sm text-gray-500 dark:text-gray-400 space-y-1 mb-4">
-                      <p className="flex items-center gap-2">
-                        <FaMapMarkerAlt />
-                        {cert.location}
-                      </p>
-                      <p className="flex items-center gap-2">
-                        <FaCalendar />
-                        {cert.date}
-                      </p>
-                    </div>
-                    {cert.topics && cert.topics.length > 0 && (
-                      <div className="mt-4">
-                        <p className="font-semibold text-sm mb-2">Topics Covered:</p>
-                        <ul className="text-sm text-gray-600 dark:text-gray-400 space-y-1">
-                          {cert.topics.map((topic, idx) => (
-                            <li key={idx} className="flex items-start gap-2">
-                              <span className="text-primary-600 dark:text-primary-400">•</span>
-                              <span>{topic}</span>
-                            </li>
-                          ))}
-                        </ul>
-                      </div>
-                    )}
-                  </CardContent>
-                </Card>
-              </motion.div>
-            ))}
-          </div>
-        </motion.div>
+    <section id="certifications" className="section-wrap border-t border-slate-200 dark:border-slate-800">
+      <h2 className="section-heading">Certifications & Honors</h2>
+      <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-5">
+        {certifications.map(cert => {
+          const Icon = cert.validation ? BadgeCheck : cert.topics ? BookOpen : Award;
+          return (
+            <article key={cert.id} className="surface p-6 flex flex-col items-start">
+              <div className="flex items-center gap-3 mb-5">
+                <span className="icon-box"><Icon size={23} /></span>
+                <p className="text-sm muted">{cert.date}</p>
+              </div>
+              <h3 className="text-xl font-bold tracking-tight">{cert.name}</h3>
+              <p className="mt-2 mb-5 muted">{cert.institution}{cert.location && ' · ' + cert.location}</p>
+              {cert.url && <a className="accent inline-flex items-center gap-1 font-semibold hover:underline"
+                href={cert.url} target="_blank" rel="noreferrer">{cert.link} <ArrowUpRight size={17} /></a>}
+              {cert.validation && <p className="mt-3 text-xs muted">Validation number
+                <code className="block mt-1 break-all select-all">{cert.validation}</code>
+              </p>}
+              {cert.topics && (
+                <details className="w-full mt-auto border-t border-slate-200 dark:border-slate-700 pt-4">
+                  <summary className="cursor-pointer font-semibold accent">Course topics</summary>
+                  <ul className="mt-3 list-disc pl-5 space-y-2 text-sm muted marker:text-sky-500">
+                    {cert.topics.map(topic => <li key={topic}>{topic}</li>)}
+                  </ul>
+                </details>
+              )}
+            </article>
+          );
+        })}
       </div>
     </section>
   );

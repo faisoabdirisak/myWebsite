@@ -13,12 +13,17 @@
     {
       "name": "Backend & APIs",
       "icon": "server",
-      "skills": ["Django", "Flask", "Node.js", "Firebase Cloud Functions", "REST APIs"]
+      "skills": ["Django", "Flask", "Node.js", "Firebase Cloud Functions", "REST APIs", "FastAPI", "Express"]
     },
     {
       "name": "Databases",
       "icon": "database",
       "skills": ["PostgreSQL", "MySQL", "MongoDB", "Firebase Firestore", "DynamoDB", "JSON", "Relational Database Design"]
+    },
+    {
+      "name": "Software Engineering",
+      "icon": "layers",
+      "skills": ["Full-Stack Development", "Agile Development", "Debugging", "Version Control", "SDLC", "System Design", "Testing & Documentation"]
     },
     {
       "name": "Cloud & Infrastructure",
@@ -28,17 +33,17 @@
     {
       "name": "DevOps & Automation",
       "icon": "settings",
-      "skills": ["Docker", "Kubernetes", "Terraform", "Ansible", "Jenkins", "GitHub Actions", "CI/CD Pipelines", "Infrastructure as Code (IaC)", "Linux Fundamentals"]
+      "skills": ["Docker", "Kubernetes", "Terraform", "Ansible", "Jenkins", "GitHub Actions", "CI/CD Pipelines", "Infrastructure as Code (IaC)", "Linux Fundamentals", "Podman"]
+    },
+    {
+      "name": "DevSecOps & Application Security",
+      "icon": "shield",
+      "skills": ["Semgrep", "Bandit", "CodeQL", "Snyk", "Trivy", "Grype", "Checkov", "OWASP ZAP", "Nuclei", "OPA/Rego", "OAuth 2.0"]
     },
     {
       "name": "Networking & Systems",
       "icon": "network",
-      "skills": ["TCP/IP Concepts", "Cloud Networking", "Public/Private Subnets", "NAT Gateways", "High Availability Architecture", "System Integration", "Network Programming Foundations"]
-    },
-    {
-      "name": "Software Engineering",
-      "icon": "layers",
-      "skills": ["Full-Stack Development", "Agile Development", "Debugging", "Version Control", "SDLC", "System Design", "Testing & Documentation"]
+      "skills": ["TCP/IP Concepts", "Cloud Networking", "Public/Private Subnets", "NAT Gateways", "High-Availability Architecture", "System Integration", "Network Programming Foundations"]
     },
     {
       "name": "Tools & Platforms",

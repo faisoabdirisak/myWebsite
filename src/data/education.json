@@ -2,19 +2,19 @@
   "education": [
     {
       "id": "1",
-      "degree": "B.S. Information Technology Infrastructure",
+      "degree": "B.A.Sc. in Information Technology Infrastructure",
       "institution": "University of Minnesota Twin Cities",
       "location": "Minneapolis, MN",
       "expectedGraduation": "Spring 2027",
-      "description": "Pursuing a Bachelor of Applied Science - BASc in Information Technology Infrastructure with a sub-plan in DevOps and Cloud at the University of Minnesota Twin Cities. Focused on cloud architecture, infrastructure automation, and scalable systems deployment using AWS, Azure, and Google Cloud"
+      "description": "DevSecOps and Project Management track. Elected to the Honor Society of Phi Kappa Phi in 2026."
     },
     {
       "id": "2",
       "degree": "Bachelor's degree in Information Technology",
       "institution": "Jomo Kenyatta University of Agriculture and Technology",
       "location": "Nairobi, Kenya",
-      "graduationDate": "Finished The Coursework Until 3rd year",
-      "description": "Completed coursework at JKUAT covering programming, database systems, networking, web development, and software engineering. Gained practical experience in systems analysis and IT project management through hands-on labs and group projects.."
+      "graduationDate": "Completed coursework through the third year",
+      "description": "Completed coursework at JKUAT covering programming, database systems, networking, web development, and software engineering. Gained practical experience in systems analysis and IT project management through hands-on labs and group projects."
     },
     {
       "id": "3",

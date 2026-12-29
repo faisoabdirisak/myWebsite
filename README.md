@@ -1,81 +1,67 @@
-# Faiso A. Hussein - Portfolio Website
+# Faiso Hussein | Software Engineering Portfolio
 
-A modern, responsive portfolio website built with React, TypeScript, Tailwind CSS, and Vite. Features include dark/light mode toggle, smooth animations, contact form, and resume download functionality.
+[Portfolio](https://my-portfolio-eight-sigma-93.vercel.app/) · [Résumé](public/Faiso_Hussein_Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/faiso-abdirisak/) · [GitHub](https://github.com/faisoabdirisak)
 
-## 🌟 Features
+![Faiso Hussein, software engineer specializing in DevSecOps and cloud infrastructure](public/social.jpg)
 
-- **Responsive Design**: Fully responsive layout that works on all devices
-- **Dark/Light Mode**: Toggle between dark and light themes with smooth transitions
-- **Modern UI**: Built with Tailwind CSS and Radix UI components
-- **Smooth Animations**: Framer Motion and intersection observer for engaging animations
-- **Contact Form**: Functional contact form with toast notifications (data stored in localStorage)
-- **Resume Download**: Download resume PDF directly from the website
-- **SEO Optimized**: Meta tags and semantic HTML for better search engine visibility
-- **TypeScript**: Fully typed codebase for better developer experience
-- **JSON Data Storage**: All content stored in JSON files for easy updates
+I build web applications and automate how they reach production. This portfolio covers my work in full-stack development, cloud infrastructure, and application security, including my cybersecurity and DevSecOps internship at Link Clicks and software engineering role at Redian Software Global.
 
-## 🛠️ Tech Stack
+## Featured projects
 
-- **Frontend Framework**: React 18
-- **Build Tool**: Vite
-- **Styling**: Tailwind CSS v3
-- **Language**: TypeScript
-- **Animations**: Framer Motion
-- **UI Components**: Radix UI
-- **Icons**: React Icons, Lucide React
-- **Notifications**: React Toastify
+The site includes 15 projects and six case studies. Each case study describes the engineering challenge, my contribution, and how the system works.
 
-## 🚀 Getting Started
+| Project | What I worked on |
+| --- | --- |
+| [Incident Command](https://github.com/faisoabdirisak/4121-DevOpsTEAM) | Role-based access with OPA/Rego, rootless containers, and automated security checks |
+| [Microservices Voting Application](https://github.com/faisoabdirisak/Voting-app-devops) | Kubernetes deployments, service discovery, health checks, and persistent storage |
+| [YOLO](https://github.com/faisoabdirisak/yolo) | Automated builds and Azure deployments with Jenkins, Terraform, and Ansible |
+| [Talivoy](https://talivoy.netlify.app/) | Career planning with IBM Granite, résumé analysis, and personalized 30-day plans |
+| [AWS Cloud Architecture & Serverless Solutions](src/data/caseStudies.ts) | VPC networking, load balancing, and event-driven workflows |
+| [Highly Available AWS Web Infrastructure](https://github.com/faisoabdirisak/Highly-Available-AWS-Web-Infrastructure) | Route 53, EC2, load balancing, and redundancy testing |
 
-### Prerequisites
+## Run locally
 
-- Node.js (v18 or higher)
-- npm or yarn
+Built with React 19, TypeScript, Vite 7, and Tailwind CSS 3. Use Node.js 20.19+ on the 20.x line or Node.js 22.12 and newer.
 
-### Installation
-
-1. Clone the repository
-2. Navigate to the portfolio directory: `cd portfolio`
-3. Install dependencies: `npm install`
-4. Start the development server: `npm run dev`
-
-The application will be available at `http://localhost:5000`
-
-### Build for Production
-
-```bash
-npm run build
-npm run preview
+```sh
+git clone https://github.com/faisoabdirisak/myWebsite.git
+cd myWebsite
+npm ci
+npm run dev
 ```
 
-## 📝 Updating Content
+Open [localhost:5000](http://localhost:5000). By default, the contact form opens a draft in the visitor's email app. The visitor must send it there. Direct submission requires a configured form service.
 
-All content is stored in JSON files in the `src/data` directory:
+## Development commands
 
-- **Personal Info**: `src/data/personal.json`
-- **Skills**: `src/data/skills.json`
-- **Experience**: `src/data/experience.json`
-- **Projects**: `src/data/projects.json`
-- **Education**: `src/data/education.json`
-- **Certifications**: `src/data/certifications.json`
+Run the following commands from this directory after installing dependencies with `npm ci`. On Windows, use `npm.cmd` and `npx.cmd` if PowerShell blocks the script wrappers.
 
-### Updating Resume
+| Command | Purpose |
+| --- | --- |
+| `npm run dev` | Start Vite at [localhost:5000](http://localhost:5000) |
+| `npx tsc --noEmit` | Type-check the React and TypeScript source |
+| `npm run lint` | Run the configured JavaScript and JSX lint checks |
+| `npm run build` | Create the production site in `dist/` |
+| `npm run preview -- --port 5197` | Serve the production build at [localhost:5197](http://localhost:5197) |
 
-Replace `public/Faiso_Hussein_Resume.pdf` with your updated resume PDF.
+## Update content
 
-## 🌐 Deployment
+| File | What to edit |
+| --- | --- |
+| [personal.json](src/data/personal.json) | Name, headline, introduction, bio, email, and social links |
+| [experience.json](src/data/experience.json) | Companies, dates, roles, and responsibilities, newest first |
+| [projects.json](src/data/projects.json) | Project descriptions, technologies, categories, repository links, and demos |
+| [caseStudies.ts](src/data/caseStudies.ts) | Featured order, technical challenges, contributions, diagrams, and CI evidence |
+| [skills.json](src/data/skills.json) | Skill groups and their display order |
+| [education.json](src/data/education.json) | Degrees, coursework, and graduation dates |
+| [certifications.json](src/data/certifications.json) | Credentials, verification links, honors, and course topics |
 
-### Vercel / Netlify
-1. Push code to GitHub
-2. Import repository
-3. Build command: `npm run build`
-4. Publish directory: `dist`
+Give each project a unique string ID. To feature it, add a study with the same ID. Use a category defined in [Portfolio.tsx](src/components/sections/Portfolio.tsx). Omit unavailable repository and demo links. Put screenshots in [public/](public/) and use their filenames in the study’s evidence list.
 
-## 👤 Author
+Replace [the résumé](public/Faiso_Hussein_Resume.pdf), [portrait](public/portrait.webp), [favicon](public/fh.svg), or [social preview](public/social.jpg) under their current filenames to keep existing links working.
 
-**Faiso A. Hussein**
-- Email: faisoabdirisak@gmail.com
-- Phone: (612) 283-8374
-- Location: Shakopee, MN
-- LinkedIn: [Faiso Hussein](https://www.linkedin.com/in/faiso-hussein)
-- GitHub: [@faisoabdirisak](https://github.com/faisoabdirisak)
+## Before publishing
+
+Run the type check and build, then open the preview. Check the mobile menu, theme switch, project filters, case studies, résumé download, and email links. Confirm that the contact button matches the configured delivery method. Only the theme preference is saved in local storage.
+
+Use the directory containing `package.json` as the hosting project root, build with `npm run build`, and publish `dist`. Follow the [deployment guide](DEPLOYMENT.md) to configure form handling and the public site URL.

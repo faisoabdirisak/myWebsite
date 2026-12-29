@@ -1,5 +1,5 @@
+import Education from './components/sections/Education';
 import { ThemeProvider } from './contexts/ThemeContext';
-import { Toaster } from './components/ui/toaster';
 import NavBar from './components/NavBar';
 import Footer from './components/Footer';
 import Hero from './components/sections/Hero';
@@ -13,19 +13,19 @@ import Contact from './components/sections/Contact';
 function App() {
   return (
     <ThemeProvider>
-      <div className="min-h-screen bg-white dark:bg-gray-900 text-gray-900 dark:text-gray-100 transition-colors">
+      <div className="min-h-screen bg-white dark:bg-slate-950 text-slate-900 dark:text-slate-100 transition-colors">
         <NavBar />
         <main>
           <Hero />
           <About />
-          <Skills />
-          <Portfolio />
           <Experience />
+          <Portfolio />
+          <Skills />
+          <Education />
           <Certifications />
           <Contact />
         </main>
         <Footer />
-        <Toaster />
       </div>
     </ThemeProvider>
   );

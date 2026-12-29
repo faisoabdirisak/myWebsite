@@ -1,12 +1,42 @@
 {
   "certifications": [
     {
+      "id": "4",
+      "name": "AWS Certified Cloud Practitioner",
+      "institution": "Amazon Web Services",
+      "date": "April 2026 – April 2029",
+      "url": "https://aws.amazon.com/verification",
+      "link": "Verify with AWS",
+      "validation": "79e229ea58f0448baca16f5cf37fd305"
+    },
+    {
+      "id": "5",
+      "name": "Phi Kappa Phi",
+      "institution": "The Honor Society of Phi Kappa Phi",
+      "date": "Elected member, 2026",
+      "url": "https://phikappaphi.meritpages.com/stories/Faiso-Hussein-Elected-to-Membership-into-The-Honor-Society-of-Phi-Kappa-Phi/188114665",
+      "link": "Read announcement"
+    },
+    {
+      "id": "6",
+      "name": "IBM AI Challenge",
+      "institution": "Talivoy",
+      "date": "Participant, 2026",
+      "url": "https://talivoy.netlify.app/",
+      "link": "Explore Talivoy"
+    },
+    {
       "id": "1",
       "name": "DevOps Engineering Course",
       "institution": "Moringa School",
       "location": "Nairobi, Kenya",
       "date": "11/2024 – 02/2025",
-      "topics": ["Containerization: Docker, Kubernetes", "CI/CD: Jenkins, GitHub Actions", "Cloud: AWS, Azure, Google Cloud Platform", "Infrastructure as Code: Terraform, Ansible"]
+      "topics": [
+        "Containerization: Docker, Kubernetes",
+        "CI/CD: Jenkins, GitHub Actions",
+        "Cloud: AWS, Azure, Google Cloud Platform",
+        "Infrastructure as Code: Terraform, Ansible"
+      ]
     },
     {
       "id": "2",
@@ -14,7 +44,11 @@
       "institution": "iTalanta Academy",
       "location": "Nairobi, Kenya",
       "date": "08/2021 – 07/2022",
-      "topics": ["Web development: HTML, CSS, JavaScript, jQuery", "Front-end: React.js", "Backend: Firebase Cloud"]
+      "topics": [
+        "Web development: HTML, CSS, JavaScript, jQuery",
+        "Front-end: React.js",
+        "Backend: Firebase Cloud"
+      ]
     },
     {
       "id": "3",
@@ -22,7 +56,11 @@
       "institution": "Moringa School",
       "location": "Nairobi, Kenya",
       "date": "09/2021 – 05/2022",
-      "topics": ["Web development: HTML, CSS, JavaScript, jQuery", "Front-end: AngularJS", "Backend: Python, Flask, Django, PostgreSQL"]
+      "topics": [
+        "Web development: HTML, CSS, JavaScript, jQuery",
+        "Front-end: AngularJS",
+        "Backend: Python, Flask, Django, PostgreSQL"
+      ]
     }
   ]
 }
